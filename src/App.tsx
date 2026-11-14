@@ -88,14 +88,15 @@ function App() {
   return (
     <div className="app-shell min-h-dvh bg-canvas text-ink">
       <div className="app-layout">
-        <ProfileBio />
+        <aside className="profile-rail" aria-label="About Aditya and quick links">
+          <ProfileBio />
+          <ProfileInterests />
+          <QuickLinks />
+        </aside>
 
         <div className="workspace-shell">
           <WorkspaceGrid />
         </div>
-
-        <ProfileInterests />
-        <QuickLinks />
 
         <div className="weather-region">
           <MumbaiStatus />

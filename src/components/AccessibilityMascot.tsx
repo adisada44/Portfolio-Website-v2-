@@ -210,9 +210,9 @@ export default function AccessibilityMascot({
   };
 
   const panelTransition = useTransition(isOpen, {
-    from: { opacity: 0, transform: 'translate3d(-6px, 8px, 0) scale(0.97)' },
+    from: { opacity: 0, transform: 'translate3d(6px, 8px, 0) scale(0.97)' },
     enter: { opacity: 1, transform: 'translate3d(0, 0, 0) scale(1)' },
-    leave: { opacity: 0, transform: 'translate3d(-4px, 6px, 0) scale(0.98)' },
+    leave: { opacity: 0, transform: 'translate3d(4px, 6px, 0) scale(0.98)' },
     config: config.stiff,
     immediate: motionIsReduced || !panelMotionAllowed,
   });
@@ -325,11 +325,7 @@ export default function AccessibilityMascot({
               key={src}
               src={src}
               alt=""
-              className={
-                src === activeFrame
-                  ? 'mascot-pose is-visible'
-                  : 'mascot-pose'
-              }
+              className={`mascot-pose${src === activeFrame ? ' is-visible' : ''}`}
               draggable="false"
               decoding="async"
               fetchPriority={src === curlFrames[0] ? 'high' : 'auto'}

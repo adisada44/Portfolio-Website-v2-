@@ -1,22 +1,22 @@
 const socialLinks = [
   {
     label: 'GitHub',
-    icon: '/figma/github.svg',
+    icon: '/figma/homepage-2026-11/github.svg',
     href: 'https://github.com/adisada44',
   },
   {
     label: 'LinkedIn',
-    icon: '/figma/linkedin.svg',
+    icon: '/figma/homepage-2026-11/linkedin.svg',
     href: 'https://www.linkedin.com/in/aditya-sadashiv-907136222/',
   },
   {
     label: 'Compose an email in Gmail',
-    icon: '/figma/email.svg',
+    icon: '/figma/homepage-2026-11/email.svg',
     href: 'https://mail.google.com/mail/?view=cm&fs=1&to=adisadashiv44%40gmail.com',
   },
   {
     label: 'Behance',
-    icon: '/figma/behance.svg',
+    icon: '/figma/homepage-2026-11/behance.svg',
     href: 'https://www.behance.net/adityasadashiv',
   },
 ];
@@ -24,7 +24,6 @@ const socialLinks = [
 export default function QuickLinks() {
   return (
     <footer className="workspace-footer" aria-label="Quick links">
-      <div className="workspace-footer-divider" aria-hidden="true" />
       <div className="quick-links-row">
         <nav className="flex items-center gap-6" aria-label="Social links">
           {socialLinks.map((link) => (
@@ -52,7 +51,7 @@ export default function QuickLinks() {
           href="https://docs.google.com/document/d/1TsPbPC82Y_QkZVArYMhikfcYzLpCDpH88zBHZkCwEl0/edit?usp=sharing"
           target="_blank"
           rel="noreferrer noopener"
-          className="link-hover resume-label font-semibold text-copy"
+          className="link-hover resume-label font-semibold text-ink"
           aria-label="Open Aditya Sadashiv's resume in Google Docs"
         >
           Resume

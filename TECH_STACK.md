@@ -71,7 +71,9 @@ Tailwind CSS v4 tokens and project-owned component styles live in `src/index.css
 --font-sans: "Inter", sans-serif;
 ```
 
-Inter is the sole typeface across editorial content, utility information, metadata, navigation, and interactive text. Google Fonts supplies the 400, 500, 600, and 700 weights.
+Inter covers editorial content, metadata, navigation and interactive text. Google Fonts supplies the 400, 500, 600 and 700 weights. The November Figma revision uses Instrument Sans 500/600 for weather only. Main profile text is 15px/24px and notes are 13px/21px.
+
+The current homepage follows Figma node `442:73`: a 344px sidebar groups biography, interests and quick links; a vertical divider separates it from the workspace. The fixed mascot sits bottom-right and opens its menu inward (above it on mobile). The existing 1024px breakpoint is retained. Detailed design differences, responsive decisions, local asset mapping and Chrome verification are recorded in `docs/homepage-2026-11.md`.
 
 Component-specific motion and interaction classes also live in `src/index.css`, including link states, the progress runner, hammer animation, mascot control, and accessibility panel. Reduced motion is handled through both `prefers-reduced-motion` and a site preference.
 

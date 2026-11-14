@@ -227,12 +227,14 @@ export default function MumbaiStatus() {
   return (
     <div className="weather-status" title={weatherDetails}>
       <div className="flex items-center gap-2">
-        <WeatherIcon
+        {description.kind === 'cloudy' ? (
+          <img src="/figma/homepage-2026-11/cloud.svg" width={24} height={24} alt="" />
+        ) : <WeatherIcon
           size={24}
           weight="regular"
           className="text-copy"
           aria-hidden="true"
-        />
+        />}
         <p className="weather-copy text-copy">
           {messageParts[0]}
           <span className="weather-city">MUMBAI</span>

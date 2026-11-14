@@ -1,0 +1,26 @@
+{
+  "initial": {
+    "state": "running",
+    "loop": true,
+    "duration": 13,
+    "gain": 0.79392409324646
+  },
+  "preferences": {
+    "overflow": false,
+    "scale": "1px",
+    "lights": "none",
+    "wordsInsidePaper": true
+  },
+  "errors": [],
+  "checks": [
+    "keyboard opt-in",
+    "ink checkmarks",
+    "no caption",
+    "decoded loop",
+    "fade to silence",
+    "hidden pause/visible resume",
+    "off preference retained",
+    "audio failure/retry",
+    "saved accessibility preferences"
+  ]
+}

@@ -350,7 +350,7 @@ export default function NotFoundPage() {
         </div>
         <div className="not-found-home">
           <span>Travel back to </span>
-          <a className="not-found-home-link link-hover" href="/">
+          <a className="not-found-home-link link-hover" href="/home">
             home planet
             <span className="not-found-home-arrow external-link-icon" aria-hidden="true" />
           </a>

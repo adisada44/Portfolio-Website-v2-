@@ -1,0 +1,1778 @@
+[
+  {
+    "viewport": [
+      1440,
+      955
+    ],
+    "overflow": false,
+    "mascot": {
+      "x": 1322,
+      "y": 810,
+      "width": 110,
+      "height": 137,
+      "top": 810,
+      "right": 1432,
+      "bottom": 947,
+      "left": 1322
+    },
+    "rail": {
+      "x": 0,
+      "y": 0,
+      "width": 344,
+      "height": 955,
+      "top": 0,
+      "right": 344,
+      "bottom": 955,
+      "left": 0
+    },
+    "bio": {
+      "x": 24,
+      "y": 24,
+      "width": 320,
+      "height": 182,
+      "top": 24,
+      "right": 344,
+      "bottom": 206,
+      "left": 24
+    },
+    "interests": {
+      "x": 24,
+      "y": 278,
+      "width": 320,
+      "height": 280,
+      "top": 278,
+      "right": 344,
+      "bottom": 558,
+      "left": 24
+    },
+    "links": {
+      "x": 24,
+      "y": 630,
+      "width": 320,
+      "height": 22,
+      "top": 630,
+      "right": 344,
+      "bottom": 652,
+      "left": 24
+    },
+    "story": {
+      "x": 528.5,
+      "y": 378.5,
+      "width": 728,
+      "height": 234,
+      "top": 378.5,
+      "right": 1256.5,
+      "bottom": 612.5,
+      "left": 528.5
+    },
+    "bodyFont": "15px",
+    "loadedAssets": [
+      {
+        "src": "/figma/homepage-2026-11/avatar.png",
+        "width": 320,
+        "height": 294,
+        "rendered": {
+          "x": 24,
+          "y": 24,
+          "width": 36,
+          "height": 36,
+          "top": 24,
+          "right": 60,
+          "bottom": 60,
+          "left": 24
+        }
+      },
+      {
+        "src": "/figma/homepage-2026-11/hammer.svg",
+        "width": 40,
+        "height": 40,
+        "rendered": {
+          "x": 872.5,
+          "y": 378.5,
+          "width": 40,
+          "height": 40,
+          "top": 378.5,
+          "right": 912.5,
+          "bottom": 418.5,
+          "left": 872.5
+        }
+      },
+      {
+        "src": "/figma/homepage-2026-11/cloud.svg",
+        "width": 24,
+        "height": 24,
+        "rendered": {
+          "x": 1131.234375,
+          "y": 19,
+          "width": 24,
+          "height": 24,
+          "top": 19,
+          "right": 1155.234375,
+          "bottom": 43,
+          "left": 1131.234375
+        }
+      },
+      {
+        "src": "/mascot/Curl_01.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 1322,
+          "y": 814.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1432,
+          "bottom": 941.53125,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 1322,
+          "y": 814.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1432,
+          "bottom": 941.53125,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 1322,
+          "y": 814.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1432,
+          "bottom": 941.53125,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 1322,
+          "y": 814.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1432,
+          "bottom": 941.53125,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 1322,
+          "y": 814.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1432,
+          "bottom": 941.53125,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_06.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 1322,
+          "y": 814.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1432,
+          "bottom": 941.53125,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/attentive.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 1322,
+          "y": 814.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1432,
+          "bottom": 941.53125,
+          "left": 1322
+        }
+      }
+    ],
+    "masks": [
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/github.svg\")",
+        "box": {
+          "x": 24,
+          "y": 630,
+          "width": 22,
+          "height": 22,
+          "top": 630,
+          "right": 46,
+          "bottom": 652,
+          "left": 24
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/linkedin.svg\")",
+        "box": {
+          "x": 70,
+          "y": 630,
+          "width": 22,
+          "height": 22,
+          "top": 630,
+          "right": 92,
+          "bottom": 652,
+          "left": 70
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/email.svg\")",
+        "box": {
+          "x": 116,
+          "y": 630,
+          "width": 22,
+          "height": 22,
+          "top": 630,
+          "right": 138,
+          "bottom": 652,
+          "left": 116
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/behance.svg\")",
+        "box": {
+          "x": 162,
+          "y": 630,
+          "width": 22,
+          "height": 22,
+          "top": 630,
+          "right": 184,
+          "bottom": 652,
+          "left": 162
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/arrow-up-right.svg\")",
+        "box": {
+          "x": 1021.0625,
+          "y": 594,
+          "width": 16,
+          "height": 16,
+          "top": 594,
+          "right": 1037.0625,
+          "bottom": 610,
+          "left": 1021.0625
+        }
+      }
+    ],
+    "interLoaded": true,
+    "panel": {
+      "x": 1034,
+      "y": 564,
+      "width": 280,
+      "height": 365
+    },
+    "checks": "images, masks, overflow, menu bounds, 5 switches, Escape focus return, keyboard opening, large text, reset, outside-click dismissal",
+    "errors": []
+  },
+  {
+    "viewport": [
+      1612,
+      884
+    ],
+    "overflow": false,
+    "mascot": {
+      "x": 1494,
+      "y": 739,
+      "width": 110,
+      "height": 137,
+      "top": 739,
+      "right": 1604,
+      "bottom": 876,
+      "left": 1494
+    },
+    "rail": {
+      "x": 0,
+      "y": 0,
+      "width": 344,
+      "height": 884,
+      "top": 0,
+      "right": 344,
+      "bottom": 884,
+      "left": 0
+    },
+    "bio": {
+      "x": 24,
+      "y": 24,
+      "width": 320,
+      "height": 182,
+      "top": 24,
+      "right": 344,
+      "bottom": 206,
+      "left": 24
+    },
+    "interests": {
+      "x": 24,
+      "y": 278,
+      "width": 320,
+      "height": 280,
+      "top": 278,
+      "right": 344,
+      "bottom": 558,
+      "left": 24
+    },
+    "links": {
+      "x": 24,
+      "y": 630,
+      "width": 320,
+      "height": 22,
+      "top": 630,
+      "right": 344,
+      "bottom": 652,
+      "left": 24
+    },
+    "story": {
+      "x": 574.5,
+      "y": 343,
+      "width": 808,
+      "height": 234,
+      "top": 343,
+      "right": 1382.5,
+      "bottom": 577,
+      "left": 574.5
+    },
+    "bodyFont": "15px",
+    "loadedAssets": [
+      {
+        "src": "/figma/homepage-2026-11/avatar.png",
+        "width": 320,
+        "height": 294,
+        "rendered": {
+          "x": 24,
+          "y": 24,
+          "width": 36,
+          "height": 36,
+          "top": 24,
+          "right": 60,
+          "bottom": 60,
+          "left": 24
+        }
+      },
+      {
+        "src": "/figma/homepage-2026-11/hammer.svg",
+        "width": 40,
+        "height": 40,
+        "rendered": {
+          "x": 958.5,
+          "y": 343,
+          "width": 40,
+          "height": 40,
+          "top": 343,
+          "right": 998.5,
+          "bottom": 383,
+          "left": 958.5
+        }
+      },
+      {
+        "src": "/figma/homepage-2026-11/cloud.svg",
+        "width": 24,
+        "height": 24,
+        "rendered": {
+          "x": 1303.234375,
+          "y": 19,
+          "width": 24,
+          "height": 24,
+          "top": 19,
+          "right": 1327.234375,
+          "bottom": 43,
+          "left": 1303.234375
+        }
+      },
+      {
+        "src": "/mascot/Curl_01.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 1494,
+          "y": 743.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 743.125,
+          "right": 1604,
+          "bottom": 870.53125,
+          "left": 1494
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 1494,
+          "y": 743.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 743.125,
+          "right": 1604,
+          "bottom": 870.53125,
+          "left": 1494
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 1494,
+          "y": 743.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 743.125,
+          "right": 1604,
+          "bottom": 870.53125,
+          "left": 1494
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 1494,
+          "y": 743.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 743.125,
+          "right": 1604,
+          "bottom": 870.53125,
+          "left": 1494
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 1494,
+          "y": 743.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 743.125,
+          "right": 1604,
+          "bottom": 870.53125,
+          "left": 1494
+        }
+      },
+      {
+        "src": "/mascot/Curl_06.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 1494,
+          "y": 743.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 743.125,
+          "right": 1604,
+          "bottom": 870.53125,
+          "left": 1494
+        }
+      },
+      {
+        "src": "/mascot/attentive.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 1494,
+          "y": 743.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 743.125,
+          "right": 1604,
+          "bottom": 870.53125,
+          "left": 1494
+        }
+      }
+    ],
+    "masks": [
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/github.svg\")",
+        "box": {
+          "x": 24,
+          "y": 630,
+          "width": 22,
+          "height": 22,
+          "top": 630,
+          "right": 46,
+          "bottom": 652,
+          "left": 24
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/linkedin.svg\")",
+        "box": {
+          "x": 70,
+          "y": 630,
+          "width": 22,
+          "height": 22,
+          "top": 630,
+          "right": 92,
+          "bottom": 652,
+          "left": 70
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/email.svg\")",
+        "box": {
+          "x": 116,
+          "y": 630,
+          "width": 22,
+          "height": 22,
+          "top": 630,
+          "right": 138,
+          "bottom": 652,
+          "left": 116
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/behance.svg\")",
+        "box": {
+          "x": 162,
+          "y": 630,
+          "width": 22,
+          "height": 22,
+          "top": 630,
+          "right": 184,
+          "bottom": 652,
+          "left": 162
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/arrow-up-right.svg\")",
+        "box": {
+          "x": 1107.0625,
+          "y": 558.5,
+          "width": 16,
+          "height": 16,
+          "top": 558.5,
+          "right": 1123.0625,
+          "bottom": 574.5,
+          "left": 1107.0625
+        }
+      }
+    ],
+    "interLoaded": true,
+    "panel": {
+      "x": 1206,
+      "y": 493,
+      "width": 280,
+      "height": 365
+    },
+    "checks": "images, masks, overflow, menu bounds, 5 switches, Escape focus return, keyboard opening, large text, reset, outside-click dismissal",
+    "errors": []
+  },
+  {
+    "viewport": [
+      1024,
+      600
+    ],
+    "overflow": false,
+    "mascot": {
+      "x": 906,
+      "y": 455,
+      "width": 110,
+      "height": 137,
+      "top": 455,
+      "right": 1016,
+      "bottom": 592,
+      "left": 906
+    },
+    "rail": {
+      "x": 0,
+      "y": 0,
+      "width": 344,
+      "height": 600,
+      "top": 0,
+      "right": 344,
+      "bottom": 600,
+      "left": 0
+    },
+    "bio": {
+      "x": 24,
+      "y": 24,
+      "width": 320,
+      "height": 182,
+      "top": 24,
+      "right": 344,
+      "bottom": 206,
+      "left": 24
+    },
+    "interests": {
+      "x": 24,
+      "y": 278,
+      "width": 320,
+      "height": 280,
+      "top": 278,
+      "right": 344,
+      "bottom": 558,
+      "left": 24
+    },
+    "links": {
+      "x": 24,
+      "y": 630,
+      "width": 320,
+      "height": 22,
+      "top": 630,
+      "right": 344,
+      "bottom": 652,
+      "left": 24
+    },
+    "story": {
+      "x": 392,
+      "y": 201,
+      "width": 585,
+      "height": 234,
+      "top": 201,
+      "right": 977,
+      "bottom": 435,
+      "left": 392
+    },
+    "bodyFont": "15px",
+    "loadedAssets": [
+      {
+        "src": "/figma/homepage-2026-11/avatar.png",
+        "width": 320,
+        "height": 294,
+        "rendered": {
+          "x": 24,
+          "y": 24,
+          "width": 36,
+          "height": 36,
+          "top": 24,
+          "right": 60,
+          "bottom": 60,
+          "left": 24
+        }
+      },
+      {
+        "src": "/figma/homepage-2026-11/hammer.svg",
+        "width": 40,
+        "height": 40,
+        "rendered": {
+          "x": 664.5,
+          "y": 201,
+          "width": 40,
+          "height": 40,
+          "top": 201,
+          "right": 704.5,
+          "bottom": 241,
+          "left": 664.5
+        }
+      },
+      {
+        "src": "/figma/homepage-2026-11/cloud.svg",
+        "width": 24,
+        "height": 24,
+        "rendered": {
+          "x": 715.234375,
+          "y": 19,
+          "width": 24,
+          "height": 24,
+          "top": 19,
+          "right": 739.234375,
+          "bottom": 43,
+          "left": 715.234375
+        }
+      },
+      {
+        "src": "/mascot/Curl_01.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 906,
+          "y": 459.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 459.125,
+          "right": 1016,
+          "bottom": 586.53125,
+          "left": 906
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 906,
+          "y": 459.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 459.125,
+          "right": 1016,
+          "bottom": 586.53125,
+          "left": 906
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 906,
+          "y": 459.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 459.125,
+          "right": 1016,
+          "bottom": 586.53125,
+          "left": 906
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 906,
+          "y": 459.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 459.125,
+          "right": 1016,
+          "bottom": 586.53125,
+          "left": 906
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 906,
+          "y": 459.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 459.125,
+          "right": 1016,
+          "bottom": 586.53125,
+          "left": 906
+        }
+      },
+      {
+        "src": "/mascot/Curl_06.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 906,
+          "y": 459.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 459.125,
+          "right": 1016,
+          "bottom": 586.53125,
+          "left": 906
+        }
+      },
+      {
+        "src": "/mascot/attentive.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 906,
+          "y": 459.125,
+          "width": 110,
+          "height": 127.40625,
+          "top": 459.125,
+          "right": 1016,
+          "bottom": 586.53125,
+          "left": 906
+        }
+      }
+    ],
+    "masks": [
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/github.svg\")",
+        "box": {
+          "x": 24,
+          "y": 630,
+          "width": 22,
+          "height": 22,
+          "top": 630,
+          "right": 46,
+          "bottom": 652,
+          "left": 24
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/linkedin.svg\")",
+        "box": {
+          "x": 70,
+          "y": 630,
+          "width": 22,
+          "height": 22,
+          "top": 630,
+          "right": 92,
+          "bottom": 652,
+          "left": 70
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/email.svg\")",
+        "box": {
+          "x": 116,
+          "y": 630,
+          "width": 22,
+          "height": 22,
+          "top": 630,
+          "right": 138,
+          "bottom": 652,
+          "left": 116
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/behance.svg\")",
+        "box": {
+          "x": 162,
+          "y": 630,
+          "width": 22,
+          "height": 22,
+          "top": 630,
+          "right": 184,
+          "bottom": 652,
+          "left": 162
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/arrow-up-right.svg\")",
+        "box": {
+          "x": 813.0625,
+          "y": 416.5,
+          "width": 16,
+          "height": 16,
+          "top": 416.5,
+          "right": 829.0625,
+          "bottom": 432.5,
+          "left": 813.0625
+        }
+      }
+    ],
+    "interLoaded": true,
+    "panel": {
+      "x": 618,
+      "y": 209,
+      "width": 280,
+      "height": 365
+    },
+    "checks": "images, masks, overflow, menu bounds, 5 switches, Escape focus return, keyboard opening, large text, reset, outside-click dismissal",
+    "errors": []
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "overflow": false,
+    "mascot": {
+      "x": 302,
+      "y": 734,
+      "width": 76,
+      "height": 98,
+      "top": 734,
+      "right": 378,
+      "bottom": 832,
+      "left": 302
+    },
+    "rail": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 596.5,
+      "top": 0,
+      "right": 390,
+      "bottom": 596.5,
+      "left": 0
+    },
+    "bio": {
+      "x": 23.390625,
+      "y": 32,
+      "width": 343.21875,
+      "height": 182,
+      "top": 32,
+      "right": 366.609375,
+      "bottom": 214,
+      "left": 23.390625
+    },
+    "interests": {
+      "x": 23.390625,
+      "y": 254,
+      "width": 343.21875,
+      "height": 280,
+      "top": 254,
+      "right": 366.609375,
+      "bottom": 534,
+      "left": 23.390625
+    },
+    "links": {
+      "x": 23.390625,
+      "y": 574,
+      "width": 343.21875,
+      "height": 22.5,
+      "top": 574,
+      "right": 366.609375,
+      "bottom": 596.5,
+      "left": 23.390625
+    },
+    "story": {
+      "x": 23.796875,
+      "y": 652.5,
+      "width": 342.40625,
+      "height": 225.75,
+      "top": 652.5,
+      "right": 366.203125,
+      "bottom": 878.25,
+      "left": 23.796875
+    },
+    "bodyFont": "15px",
+    "loadedAssets": [
+      {
+        "src": "/figma/homepage-2026-11/avatar.png",
+        "width": 320,
+        "height": 294,
+        "rendered": {
+          "x": 93.953125,
+          "y": 32,
+          "width": 36,
+          "height": 36,
+          "top": 32,
+          "right": 129.953125,
+          "bottom": 68,
+          "left": 93.953125
+        }
+      },
+      {
+        "src": "/figma/homepage-2026-11/hammer.svg",
+        "width": 40,
+        "height": 40,
+        "rendered": {
+          "x": 175,
+          "y": 652.5,
+          "width": 40,
+          "height": 40,
+          "top": 652.5,
+          "right": 215,
+          "bottom": 692.5,
+          "left": 175
+        }
+      },
+      {
+        "src": "/figma/homepage-2026-11/cloud.svg",
+        "width": 24,
+        "height": 24,
+        "rendered": {
+          "x": 56.109375,
+          "y": 950.25,
+          "width": 24,
+          "height": 24,
+          "top": 950.25,
+          "right": 80.109375,
+          "bottom": 974.25,
+          "left": 56.109375
+        }
+      },
+      {
+        "src": "/mascot/Curl_01.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 302,
+          "y": 736.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 378,
+          "bottom": 828.09375,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 302,
+          "y": 736.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 378,
+          "bottom": 828.09375,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 302,
+          "y": 736.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 378,
+          "bottom": 828.09375,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 302,
+          "y": 736.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 378,
+          "bottom": 828.09375,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 302,
+          "y": 736.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 378,
+          "bottom": 828.09375,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_06.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 302,
+          "y": 736.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 378,
+          "bottom": 828.09375,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/attentive.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 302,
+          "y": 736.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 378,
+          "bottom": 828.09375,
+          "left": 302
+        }
+      }
+    ],
+    "masks": [
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/github.svg\")",
+        "box": {
+          "x": 73.859375,
+          "y": 574.25,
+          "width": 22,
+          "height": 22,
+          "top": 574.25,
+          "right": 95.859375,
+          "bottom": 596.25,
+          "left": 73.859375
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/linkedin.svg\")",
+        "box": {
+          "x": 119.859375,
+          "y": 574.25,
+          "width": 22,
+          "height": 22,
+          "top": 574.25,
+          "right": 141.859375,
+          "bottom": 596.25,
+          "left": 119.859375
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/email.svg\")",
+        "box": {
+          "x": 165.859375,
+          "y": 574.25,
+          "width": 22,
+          "height": 22,
+          "top": 574.25,
+          "right": 187.859375,
+          "bottom": 596.25,
+          "left": 165.859375
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/behance.svg\")",
+        "box": {
+          "x": 211.859375,
+          "y": 574.25,
+          "width": 22,
+          "height": 22,
+          "top": 574.25,
+          "right": 233.859375,
+          "bottom": 596.25,
+          "left": 211.859375
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/arrow-up-right.svg\")",
+        "box": {
+          "x": 309.203125,
+          "y": 860.875,
+          "width": 16,
+          "height": 16,
+          "top": 860.875,
+          "right": 325.203125,
+          "bottom": 876.875,
+          "left": 309.203125
+        }
+      }
+    ],
+    "interLoaded": true,
+    "panel": {
+      "x": 12,
+      "y": 375,
+      "width": 366,
+      "height": 347
+    },
+    "checks": "images, masks, overflow, menu bounds, 5 switches, Escape focus return, keyboard opening, large text, reset, outside-click dismissal",
+    "errors": []
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "overflow": false,
+    "mascot": {
+      "x": 232,
+      "y": 458,
+      "width": 76,
+      "height": 98,
+      "top": 458,
+      "right": 308,
+      "bottom": 556,
+      "left": 232
+    },
+    "rail": {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 665.5,
+      "top": 0,
+      "right": 320,
+      "bottom": 665.5,
+      "left": 0
+    },
+    "bio": {
+      "x": 20,
+      "y": 32,
+      "width": 280,
+      "height": 206,
+      "top": 32,
+      "right": 300,
+      "bottom": 238,
+      "left": 20
+    },
+    "interests": {
+      "x": 20,
+      "y": 278,
+      "width": 280,
+      "height": 325,
+      "top": 278,
+      "right": 300,
+      "bottom": 603,
+      "left": 20
+    },
+    "links": {
+      "x": 20,
+      "y": 643,
+      "width": 280,
+      "height": 22.5,
+      "top": 643,
+      "right": 300,
+      "bottom": 665.5,
+      "left": 20
+    },
+    "story": {
+      "x": 22.390625,
+      "y": 721.5,
+      "width": 275.21875,
+      "height": 225.75,
+      "top": 721.5,
+      "right": 297.609375,
+      "bottom": 947.25,
+      "left": 22.390625
+    },
+    "bodyFont": "15px",
+    "loadedAssets": [
+      {
+        "src": "/figma/homepage-2026-11/avatar.png",
+        "width": 320,
+        "height": 294,
+        "rendered": {
+          "x": 58.953125,
+          "y": 32,
+          "width": 36,
+          "height": 36,
+          "top": 32,
+          "right": 94.953125,
+          "bottom": 68,
+          "left": 58.953125
+        }
+      },
+      {
+        "src": "/figma/homepage-2026-11/hammer.svg",
+        "width": 40,
+        "height": 40,
+        "rendered": {
+          "x": 140,
+          "y": 721.5,
+          "width": 40,
+          "height": 40,
+          "top": 721.5,
+          "right": 180,
+          "bottom": 761.5,
+          "left": 140
+        }
+      },
+      {
+        "src": "/figma/homepage-2026-11/cloud.svg",
+        "width": 24,
+        "height": 24,
+        "rendered": {
+          "x": 21.109375,
+          "y": 1019.25,
+          "width": 24,
+          "height": 24,
+          "top": 1019.25,
+          "right": 45.109375,
+          "bottom": 1043.25,
+          "left": 21.109375
+        }
+      },
+      {
+        "src": "/mascot/Curl_01.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 232,
+          "y": 460.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 460.96875,
+          "right": 308,
+          "bottom": 552.09375,
+          "left": 232
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 232,
+          "y": 460.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 460.96875,
+          "right": 308,
+          "bottom": 552.09375,
+          "left": 232
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 232,
+          "y": 460.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 460.96875,
+          "right": 308,
+          "bottom": 552.09375,
+          "left": 232
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 232,
+          "y": 460.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 460.96875,
+          "right": 308,
+          "bottom": 552.09375,
+          "left": 232
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 232,
+          "y": 460.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 460.96875,
+          "right": 308,
+          "bottom": 552.09375,
+          "left": 232
+        }
+      },
+      {
+        "src": "/mascot/Curl_06.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 232,
+          "y": 460.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 460.96875,
+          "right": 308,
+          "bottom": 552.09375,
+          "left": 232
+        }
+      },
+      {
+        "src": "/mascot/attentive.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 232,
+          "y": 460.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 460.96875,
+          "right": 308,
+          "bottom": 552.09375,
+          "left": 232
+        }
+      }
+    ],
+    "masks": [
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/github.svg\")",
+        "box": {
+          "x": 38.859375,
+          "y": 643.25,
+          "width": 22,
+          "height": 22,
+          "top": 643.25,
+          "right": 60.859375,
+          "bottom": 665.25,
+          "left": 38.859375
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/linkedin.svg\")",
+        "box": {
+          "x": 84.859375,
+          "y": 643.25,
+          "width": 22,
+          "height": 22,
+          "top": 643.25,
+          "right": 106.859375,
+          "bottom": 665.25,
+          "left": 84.859375
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/email.svg\")",
+        "box": {
+          "x": 130.859375,
+          "y": 643.25,
+          "width": 22,
+          "height": 22,
+          "top": 643.25,
+          "right": 152.859375,
+          "bottom": 665.25,
+          "left": 130.859375
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/behance.svg\")",
+        "box": {
+          "x": 176.859375,
+          "y": 643.25,
+          "width": 22,
+          "height": 22,
+          "top": 643.25,
+          "right": 198.859375,
+          "bottom": 665.25,
+          "left": 176.859375
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/arrow-up-right.svg\")",
+        "box": {
+          "x": 274.203125,
+          "y": 929.875,
+          "width": 16,
+          "height": 16,
+          "top": 929.875,
+          "right": 290.203125,
+          "bottom": 945.875,
+          "left": 274.203125
+        }
+      }
+    ],
+    "interLoaded": true,
+    "panel": {
+      "x": 12,
+      "y": 99,
+      "width": 296,
+      "height": 347
+    },
+    "checks": "images, masks, overflow, menu bounds, 5 switches, Escape focus return, keyboard opening, large text, reset, outside-click dismissal",
+    "errors": []
+  },
+  {
+    "viewport": [
+      812,
+      375
+    ],
+    "overflow": false,
+    "mascot": {
+      "x": 724,
+      "y": 265,
+      "width": 76,
+      "height": 98,
+      "top": 265,
+      "right": 800,
+      "bottom": 363,
+      "left": 724
+    },
+    "rail": {
+      "x": 0,
+      "y": 0,
+      "width": 812,
+      "height": 589.21875,
+      "top": 0,
+      "right": 812,
+      "bottom": 589.21875,
+      "left": 0
+    },
+    "bio": {
+      "x": 48,
+      "y": 48.71875,
+      "width": 716,
+      "height": 158,
+      "top": 48.71875,
+      "right": 764,
+      "bottom": 206.71875,
+      "left": 48
+    },
+    "interests": {
+      "x": 48,
+      "y": 246.71875,
+      "width": 716,
+      "height": 280,
+      "top": 246.71875,
+      "right": 764,
+      "bottom": 526.71875,
+      "left": 48
+    },
+    "links": {
+      "x": 48,
+      "y": 566.71875,
+      "width": 716,
+      "height": 22.5,
+      "top": 566.71875,
+      "right": 764,
+      "bottom": 589.21875,
+      "left": 48
+    },
+    "story": {
+      "x": 44.234375,
+      "y": 662.296875,
+      "width": 723.53125,
+      "height": 224.84375,
+      "top": 662.296875,
+      "right": 767.765625,
+      "bottom": 887.140625,
+      "left": 44.234375
+    },
+    "bodyFont": "15px",
+    "loadedAssets": [
+      {
+        "src": "/figma/homepage-2026-11/avatar.png",
+        "width": 320,
+        "height": 294,
+        "rendered": {
+          "x": 304.953125,
+          "y": 48.71875,
+          "width": 36,
+          "height": 36,
+          "top": 48.71875,
+          "right": 340.953125,
+          "bottom": 84.71875,
+          "left": 304.953125
+        }
+      },
+      {
+        "src": "/figma/homepage-2026-11/hammer.svg",
+        "width": 40,
+        "height": 40,
+        "rendered": {
+          "x": 386,
+          "y": 662.296875,
+          "width": 40,
+          "height": 40,
+          "top": 662.296875,
+          "right": 426,
+          "bottom": 702.296875,
+          "left": 386
+        }
+      },
+      {
+        "src": "/figma/homepage-2026-11/cloud.svg",
+        "width": 24,
+        "height": 24,
+        "rendered": {
+          "x": 267.109375,
+          "y": 976.21875,
+          "width": 24,
+          "height": 24,
+          "top": 976.21875,
+          "right": 291.109375,
+          "bottom": 1000.21875,
+          "left": 267.109375
+        }
+      },
+      {
+        "src": "/mascot/Curl_01.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 724,
+          "y": 267.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 267.96875,
+          "right": 800,
+          "bottom": 359.09375,
+          "left": 724
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 724,
+          "y": 267.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 267.96875,
+          "right": 800,
+          "bottom": 359.09375,
+          "left": 724
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 724,
+          "y": 267.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 267.96875,
+          "right": 800,
+          "bottom": 359.09375,
+          "left": 724
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 724,
+          "y": 267.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 267.96875,
+          "right": 800,
+          "bottom": 359.09375,
+          "left": 724
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 724,
+          "y": 267.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 267.96875,
+          "right": 800,
+          "bottom": 359.09375,
+          "left": 724
+        }
+      },
+      {
+        "src": "/mascot/Curl_06.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 724,
+          "y": 267.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 267.96875,
+          "right": 800,
+          "bottom": 359.09375,
+          "left": 724
+        }
+      },
+      {
+        "src": "/mascot/attentive.png",
+        "width": 1254,
+        "height": 1254,
+        "rendered": {
+          "x": 724,
+          "y": 267.96875,
+          "width": 76,
+          "height": 91.125,
+          "top": 267.96875,
+          "right": 800,
+          "bottom": 359.09375,
+          "left": 724
+        }
+      }
+    ],
+    "masks": [
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/github.svg\")",
+        "box": {
+          "x": 276.5625,
+          "y": 566.96875,
+          "width": 22,
+          "height": 22,
+          "top": 566.96875,
+          "right": 298.5625,
+          "bottom": 588.96875,
+          "left": 276.5625
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/linkedin.svg\")",
+        "box": {
+          "x": 322.5625,
+          "y": 566.96875,
+          "width": 22,
+          "height": 22,
+          "top": 566.96875,
+          "right": 344.5625,
+          "bottom": 588.96875,
+          "left": 322.5625
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/email.svg\")",
+        "box": {
+          "x": 368.5625,
+          "y": 566.96875,
+          "width": 22,
+          "height": 22,
+          "top": 566.96875,
+          "right": 390.5625,
+          "bottom": 588.96875,
+          "left": 368.5625
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/behance.svg\")",
+        "box": {
+          "x": 414.5625,
+          "y": 566.96875,
+          "width": 22,
+          "height": 22,
+          "top": 566.96875,
+          "right": 436.5625,
+          "bottom": 588.96875,
+          "left": 414.5625
+        }
+      },
+      {
+        "mask": "url(\"http://127.0.0.1:5176/figma/homepage-2026-11/arrow-up-right.svg\")",
+        "box": {
+          "x": 520.96875,
+          "y": 869.6875,
+          "width": 16,
+          "height": 16,
+          "top": 869.6875,
+          "right": 536.96875,
+          "bottom": 885.6875,
+          "left": 520.96875
+        }
+      }
+    ],
+    "interLoaded": true,
+    "panel": {
+      "x": 12,
+      "y": 24,
+      "width": 788,
+      "height": 229
+    },
+    "checks": "images, masks, overflow, menu bounds, 5 switches, Escape focus return, keyboard opening, large text, reset, outside-click dismissal",
+    "errors": []
+  }
+]

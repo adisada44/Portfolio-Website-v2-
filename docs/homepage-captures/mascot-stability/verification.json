@@ -1,0 +1,2320 @@
+[
+  {
+    "viewport": [
+      1440,
+      955
+    ],
+    "uniqueFrames": 6,
+    "frames": [
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_06.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_01.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_06.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_01.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_06.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_01.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_06.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_01.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 1313.296875,
+          "y": 814.125,
+          "width": 127.40625,
+          "height": 127.40625,
+          "top": 814.125,
+          "right": 1440.703125,
+          "bottom": 941.53125,
+          "left": 1313.296875
+        },
+        "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+        "control": {
+          "x": 1322,
+          "y": 810,
+          "width": 110,
+          "height": 137,
+          "top": 810,
+          "right": 1432,
+          "bottom": 947,
+          "left": 1322
+        }
+      }
+    ],
+    "attentive": {
+      "src": "/mascot/attentive.png",
+      "natural": [
+        1254,
+        1254
+      ],
+      "rect": {
+        "x": 1313.296875,
+        "y": 814.1246337890625,
+        "width": 127.40625,
+        "height": 127.40625,
+        "top": 814.1246337890625,
+        "right": 1440.703125,
+        "bottom": 941.5308837890625,
+        "left": 1313.296875
+      },
+      "transform": "matrix(1, 0, 0, 1, -63.7031, 0)",
+      "control": {
+        "x": 1322,
+        "y": 810,
+        "width": 110,
+        "height": 137,
+        "top": 810,
+        "right": 1432,
+        "bottom": 947,
+        "left": 1322
+      }
+    },
+    "reducedMotion": "static across 5 seconds",
+    "geometry": "identical across four complete loops and menu pose"
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "uniqueFrames": 6,
+    "frames": [
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_06.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_01.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_06.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_01.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_06.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_01.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_06.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_05.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_04.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_03.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_01.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      },
+      {
+        "src": "/mascot/Curl_02.png",
+        "natural": [
+          1254,
+          1254
+        ],
+        "rect": {
+          "x": 294.4375,
+          "y": 736.96875,
+          "width": 91.125,
+          "height": 91.125,
+          "top": 736.96875,
+          "right": 385.5625,
+          "bottom": 828.09375,
+          "left": 294.4375
+        },
+        "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+        "control": {
+          "x": 302,
+          "y": 734,
+          "width": 76,
+          "height": 98,
+          "top": 734,
+          "right": 378,
+          "bottom": 832,
+          "left": 302
+        }
+      }
+    ],
+    "attentive": {
+      "src": "/mascot/attentive.png",
+      "natural": [
+        1254,
+        1254
+      ],
+      "rect": {
+        "x": 294.4375,
+        "y": 736.9683837890625,
+        "width": 91.125,
+        "height": 91.125,
+        "top": 736.9683837890625,
+        "right": 385.5625,
+        "bottom": 828.0933837890625,
+        "left": 294.4375
+      },
+      "transform": "matrix(1, 0, 0, 1, -45.5625, 0)",
+      "control": {
+        "x": 302,
+        "y": 734,
+        "width": 76,
+        "height": 98,
+        "top": 734,
+        "right": 378,
+        "bottom": 832,
+        "left": 302
+      }
+    },
+    "reducedMotion": "static across 5 seconds",
+    "geometry": "identical across four complete loops and menu pose"
+  }
+]

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="36" viewBox="0 0 48 36">
+  <defs>
+    <linearGradient id="wire" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#363733"/><stop offset=".32" stop-color="#d9d7ce"/>
+      <stop offset=".55" stop-color="#888981"/><stop offset="1" stop-color="#343733"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="11" cy="19" rx="4.4" ry="3.4" fill="#625f52" opacity=".55"/>
+  <ellipse cx="38" cy="13" rx="4.4" ry="3.4" fill="#56564c" opacity=".6"/>
+  <path d="M12 21C-1 20 3 5 17 6L34 6C46 6 46 15 37 16" fill="none" stroke="#282b28" stroke-opacity=".22" stroke-width="5" transform="translate(1 2)"/>
+  <path d="M11 19C-1 18 3 3 17 4L34 4C46 4 46 13 37 14" fill="none" stroke="#383a35" stroke-width="3.4"/>
+  <path d="M11 19C-1 18 3 3 17 4L34 4C46 4 46 13 37 14" fill="none" stroke="url(#wire)" stroke-width="2.3"/>
+  <path d="M8 14C5 8 10 5 18 5L33 5C39 5 42 7 42 9" fill="none" stroke="#eeece0" stroke-opacity=".8" stroke-width=".6"/>
+</svg>

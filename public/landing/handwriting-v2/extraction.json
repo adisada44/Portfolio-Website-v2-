@@ -1,0 +1,362 @@
+{
+  "sound-on": {
+    "text": "Sound on",
+    "width": 114,
+    "height": 34,
+    "gaps": []
+  },
+  "sound-off": {
+    "text": "Sound off",
+    "width": 136,
+    "height": 36,
+    "gaps": []
+  },
+  "name": {
+    "text": "ADITYA SADASHIV",
+    "width": 251,
+    "height": 34,
+    "gaps": [
+      [
+        58,
+        64
+      ],
+      [
+        108,
+        124
+      ]
+    ]
+  },
+  "role": {
+    "text": "UX designer & budding builder",
+    "width": 385,
+    "height": 30,
+    "gaps": [
+      [
+        37,
+        48
+      ],
+      [
+        143,
+        156
+      ],
+      [
+        176,
+        192
+      ],
+      [
+        277,
+        294
+      ]
+    ]
+  },
+  "internship": {
+    "text": "I am currently interning at Optimas.AI Inc",
+    "width": 625,
+    "height": 32,
+    "gaps": [
+      [
+        0,
+        7
+      ],
+      [
+        27,
+        42
+      ],
+      [
+        72,
+        93
+      ],
+      [
+        198,
+        223
+      ],
+      [
+        328,
+        356
+      ],
+      [
+        386,
+        407
+      ],
+      [
+        496,
+        503
+      ],
+      [
+        544,
+        559
+      ]
+    ]
+  },
+  "platform": {
+    "text": "redesigning user flows for their B2B GRC software.",
+    "width": 703,
+    "height": 32,
+    "gaps": [
+      [
+        92,
+        99
+      ],
+      [
+        147,
+        178
+      ],
+      [
+        225,
+        241
+      ],
+      [
+        303,
+        327
+      ],
+      [
+        361,
+        378
+      ],
+      [
+        432,
+        453
+      ],
+      [
+        499,
+        516
+      ],
+      [
+        547,
+        557
+      ],
+      [
+        569,
+        583
+      ]
+    ]
+  },
+  "strengths-heading": {
+    "text": "Things I can work through myself:",
+    "width": 503,
+    "height": 31,
+    "gaps": [
+      [
+        85,
+        111
+      ],
+      [
+        128,
+        146
+      ],
+      [
+        177,
+        211
+      ],
+      [
+        268,
+        288
+      ],
+      [
+        372,
+        396
+      ],
+      [
+        459,
+        465
+      ]
+    ]
+  },
+  "strengths": {
+    "text": "UI Design, asking questions, mapping user flows",
+    "width": 646,
+    "height": 33,
+    "gaps": [
+      [
+        0,
+        7
+      ],
+      [
+        45,
+        57
+      ],
+      [
+        140,
+        160
+      ],
+      [
+        229,
+        254
+      ],
+      [
+        362,
+        371
+      ],
+      [
+        375,
+        391
+      ],
+      [
+        484,
+        505
+      ],
+      [
+        518,
+        524
+      ],
+      [
+        560,
+        569
+      ]
+    ]
+  },
+  "research": {
+    "text": "UX Research",
+    "width": 160,
+    "height": 28,
+    "gaps": [
+      [
+        37,
+        54
+      ]
+    ]
+  },
+  "learning-heading": {
+    "text": "Things I am learning and getting better at:",
+    "width": 618,
+    "height": 35,
+    "gaps": [
+      [
+        0,
+        11
+      ],
+      [
+        89,
+        110
+      ],
+      [
+        131,
+        147
+      ],
+      [
+        180,
+        208
+      ],
+      [
+        293,
+        319
+      ],
+      [
+        361,
+        374
+      ],
+      [
+        458,
+        482
+      ],
+      [
+        555,
+        569
+      ],
+      [
+        592,
+        600
+      ]
+    ]
+  },
+  "learning": {
+    "text": "Product thinking, usability testing, accessibility,",
+    "width": 685,
+    "height": 34,
+    "gaps": [
+      [
+        99,
+        114
+      ],
+      [
+        155,
+        161
+      ],
+      [
+        215,
+        237
+      ],
+      [
+        322,
+        328
+      ],
+      [
+        353,
+        372
+      ],
+      [
+        454,
+        461
+      ],
+      [
+        466,
+        504
+      ],
+      [
+        611,
+        619
+      ],
+      [
+        643,
+        651
+      ]
+    ]
+  },
+  "system": {
+    "text": "Design systems.",
+    "width": 213,
+    "height": 29,
+    "gaps": [
+      [
+        0,
+        8
+      ],
+      [
+        86,
+        104
+      ]
+    ]
+  },
+  "portfolio": {
+    "text": "Go to my portfolio \u2192",
+    "width": 339,
+    "height": 48,
+    "gaps": [
+      [
+        0,
+        6
+      ]
+    ]
+  },
+  "credit": {
+    "text": "Inspired by Brandon Strittmatter",
+    "width": 447,
+    "height": 36,
+    "gaps": [
+      [
+        0,
+        6
+      ],
+      [
+        41,
+        47
+      ],
+      [
+        102,
+        122
+      ],
+      [
+        142,
+        170
+      ],
+      [
+        255,
+        276
+      ],
+      [
+        431,
+        438
+      ]
+    ]
+  }
+}

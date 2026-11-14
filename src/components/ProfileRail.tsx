@@ -7,7 +7,7 @@ type InlineLinkProps = {
 
 type InterestItemProps = {
   children: ReactNode;
-  note: string;
+  note?: string;
 };
 
 const BioHighlight = ({ children }: { children: ReactNode }) => (
@@ -32,7 +32,7 @@ const InlineLink = ({ children, href }: InlineLinkProps) => (
 const InterestItem = ({ children, note }: InterestItemProps) => (
   <div className="profile-interest-item">
     <p className="profile-interest-heading">{children}</p>
-    <p className="profile-interest-note">{note}</p>
+    {note && <p className="profile-interest-note">{note}</p>}
   </div>
 );
 
@@ -41,11 +41,11 @@ export function ProfileBio() {
     <section className="profile-bio" aria-labelledby="profile-name">
       <div className="profile-identity">
         <img
-          src="/profile-avatar.png"
+          src="/figma/homepage-2026-11/avatar.png"
           alt=""
           className="profile-avatar"
-          width={28}
-          height={28}
+          width={36}
+          height={36}
         />
         <div className="profile-identity-copy">
           <h1 id="profile-name" className="profile-name">
@@ -61,7 +61,7 @@ export function ProfileBio() {
         <BioHighlight>Compliance Management software</BioHighlight> used
         by large enterprises.
       </p>
-      <div className="profile-divider" aria-hidden="true" />
+      <div className="profile-divider profile-divider-bio" aria-hidden="true" />
     </section>
   );
 }
@@ -73,23 +73,13 @@ export function ProfileInterests() {
       aria-label="Experience and current interests"
     >
       <div className="profile-interests-list">
-        <div className="profile-experience">
-          <div className="profile-experience-heading">
-            <p className="profile-experience-role">UX Design Intern</p>
-            <p className="profile-experience-period">Feb 2026–Present</p>
-          </div>
-          <a
-            href="https://www.optimas.ai/"
-            target="_blank"
-            rel="noreferrer noopener"
-            className="link-hover profile-experience-company"
-          >
-            Optimas.AI Inc
-          </a>
-        </div>
+        <p className="profile-experience profile-interest-heading">
+          Currently interning at{' '}
+          <InlineLink href="https://www.optimas.ai/">Optimas.AI Inc</InlineLink>
+        </p>
 
         <div className="profile-interest-groups">
-          <InterestItem note={'To not be left with just "design" skills'}>
+          <InterestItem note="Did not want to be left with only “design” skills">
             Dabbling with{' '}
             <InlineLink href="https://threejs.org/">Three.js</InlineLink>
           </InterestItem>
@@ -105,12 +95,12 @@ export function ProfileInterests() {
             Looking for answers to life at the Gym
           </InterestItem>
 
-          <InterestItem note="Your watchlist can tell me about your taste">
+          <InterestItem>
             Enhancing my taste through <InlineHighlight>cinema</InlineHighlight>
           </InterestItem>
         </div>
       </div>
-      <div className="profile-divider" aria-hidden="true" />
+      <div className="profile-divider profile-divider-interests" aria-hidden="true" />
     </section>
   );
 }

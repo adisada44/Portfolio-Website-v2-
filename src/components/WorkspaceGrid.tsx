@@ -4,7 +4,7 @@ export default function WorkspaceGrid() {
       <section className="workspace-status">
         <div className="workspace-empty-state">
           <span className="hammer-motion" aria-hidden="true">
-            <img src="/figma/hammer.svg" alt="" className="hammer-icon" />
+            <img src="/figma/homepage-2026-11/hammer.svg" alt="" width={40} height={40} className="hammer-icon" />
           </span>
 
           <div className="workspace-empty-content">
@@ -45,9 +45,9 @@ export default function WorkspaceGrid() {
                   aria-hidden="true"
                   className="external-link-icon block size-4"
                   style={{
-                    mask: 'url(/figma/arrow-up-right.svg) center / contain no-repeat',
+                    mask: 'url(/figma/homepage-2026-11/arrow-up-right.svg) center / contain no-repeat',
                     WebkitMask:
-                      'url(/figma/arrow-up-right.svg) center / contain no-repeat',
+                      'url(/figma/homepage-2026-11/arrow-up-right.svg) center / contain no-repeat',
                   }}
                 />
               </a>

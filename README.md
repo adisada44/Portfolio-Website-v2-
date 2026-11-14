@@ -44,6 +44,9 @@ npm install
 npm run dev
 ```
 
+The notebook **Landing page** is at `/`; the existing portfolio is **Home** at `/home`.
+See [the landing-page guide](docs/landing-page.md) for the original-handwriting assets, lighting, optional audio, responsive decisions, and Vercel deployment instructions.
+
 Run the production checks with:
 
 ```bash

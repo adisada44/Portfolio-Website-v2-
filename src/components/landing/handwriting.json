@@ -1,0 +1,420 @@
+{
+  "sound-on": [
+    {
+      "text": "Sound",
+      "src": "/landing/handwriting-v2/sound-on-0.png",
+      "width": 76,
+      "height": 34
+    },
+    {
+      "text": "on",
+      "src": "/landing/handwriting-v2/sound-on-1.png",
+      "width": 38,
+      "height": 34
+    }
+  ],
+  "sound-off": [
+    {
+      "text": "Sound",
+      "src": "/landing/handwriting-v2/sound-off-0.png",
+      "width": 83,
+      "height": 36
+    },
+    {
+      "text": "off",
+      "src": "/landing/handwriting-v2/sound-off-1.png",
+      "width": 53,
+      "height": 36
+    }
+  ],
+  "name": [
+    {
+      "text": "ADITYA",
+      "src": "/landing/handwriting-v2/name-0.png",
+      "width": 120,
+      "height": 34
+    },
+    {
+      "text": "SADASHIV",
+      "src": "/landing/handwriting-v2/name-1.png",
+      "width": 131,
+      "height": 34
+    }
+  ],
+  "role": [
+    {
+      "text": "UX",
+      "src": "/landing/handwriting-v2/role-0.png",
+      "width": 43,
+      "height": 30
+    },
+    {
+      "text": "designer",
+      "src": "/landing/handwriting-v2/role-1.png",
+      "width": 108,
+      "height": 30
+    },
+    {
+      "text": "&",
+      "src": "/landing/handwriting-v2/role-2.png",
+      "width": 26,
+      "height": 30
+    },
+    {
+      "text": "budding",
+      "src": "/landing/handwriting-v2/role-3.png",
+      "width": 109,
+      "height": 30
+    },
+    {
+      "text": "builder",
+      "src": "/landing/handwriting-v2/role-4.png",
+      "width": 99,
+      "height": 30
+    }
+  ],
+  "internship": [
+    {
+      "text": "I",
+      "src": "/landing/handwriting-v2/internship-0.png",
+      "width": 37,
+      "height": 32
+    },
+    {
+      "text": "am",
+      "src": "/landing/handwriting-v2/internship-1.png",
+      "width": 44,
+      "height": 32
+    },
+    {
+      "text": "currently",
+      "src": "/landing/handwriting-v2/internship-2.png",
+      "width": 126,
+      "height": 32
+    },
+    {
+      "text": "interning",
+      "src": "/landing/handwriting-v2/internship-3.png",
+      "width": 138,
+      "height": 32
+    },
+    {
+      "text": "at",
+      "src": "/landing/handwriting-v2/internship-4.png",
+      "width": 54,
+      "height": 32
+    },
+    {
+      "text": "Optimas.AI",
+      "src": "/landing/handwriting-v2/internship-5.png",
+      "width": 151,
+      "height": 32
+    },
+    {
+      "text": "Inc",
+      "src": "/landing/handwriting-v2/internship-6.png",
+      "width": 75,
+      "height": 32
+    }
+  ],
+  "platform": [
+    {
+      "text": "redesigning",
+      "src": "/landing/handwriting-v2/platform-0.png",
+      "width": 164,
+      "height": 32
+    },
+    {
+      "text": "user",
+      "src": "/landing/handwriting-v2/platform-1.png",
+      "width": 71,
+      "height": 32
+    },
+    {
+      "text": "flows",
+      "src": "/landing/handwriting-v2/platform-2.png",
+      "width": 75,
+      "height": 32
+    },
+    {
+      "text": "for",
+      "src": "/landing/handwriting-v2/platform-3.png",
+      "width": 53,
+      "height": 32
+    },
+    {
+      "text": "their",
+      "src": "/landing/handwriting-v2/platform-4.png",
+      "width": 81,
+      "height": 32
+    },
+    {
+      "text": "B2B",
+      "src": "/landing/handwriting-v2/platform-5.png",
+      "width": 59,
+      "height": 32
+    },
+    {
+      "text": "GRC",
+      "src": "/landing/handwriting-v2/platform-6.png",
+      "width": 71,
+      "height": 32
+    },
+    {
+      "text": "software.",
+      "src": "/landing/handwriting-v2/platform-7.png",
+      "width": 129,
+      "height": 32
+    }
+  ],
+  "strengths-heading": [
+    {
+      "text": "Things",
+      "src": "/landing/handwriting-v2/strengths-heading-0.png",
+      "width": 109,
+      "height": 31
+    },
+    {
+      "text": "I",
+      "src": "/landing/handwriting-v2/strengths-heading-1.png",
+      "width": 30,
+      "height": 31
+    },
+    {
+      "text": "can",
+      "src": "/landing/handwriting-v2/strengths-heading-2.png",
+      "width": 52,
+      "height": 31
+    },
+    {
+      "text": "work",
+      "src": "/landing/handwriting-v2/strengths-heading-3.png",
+      "width": 87,
+      "height": 31
+    },
+    {
+      "text": "through",
+      "src": "/landing/handwriting-v2/strengths-heading-4.png",
+      "width": 105,
+      "height": 31
+    },
+    {
+      "text": "myself:",
+      "src": "/landing/handwriting-v2/strengths-heading-5.png",
+      "width": 120,
+      "height": 31
+    }
+  ],
+  "strengths": [
+    {
+      "text": "UI",
+      "src": "/landing/handwriting-v2/strengths-0.png",
+      "width": 51,
+      "height": 33
+    },
+    {
+      "text": "Design,",
+      "src": "/landing/handwriting-v2/strengths-1.png",
+      "width": 99,
+      "height": 33
+    },
+    {
+      "text": "asking",
+      "src": "/landing/handwriting-v2/strengths-2.png",
+      "width": 91,
+      "height": 33
+    },
+    {
+      "text": "questions,",
+      "src": "/landing/handwriting-v2/strengths-3.png",
+      "width": 142,
+      "height": 33
+    },
+    {
+      "text": "mapping",
+      "src": "/landing/handwriting-v2/strengths-4.png",
+      "width": 111,
+      "height": 33
+    },
+    {
+      "text": "user",
+      "src": "/landing/handwriting-v2/strengths-5.png",
+      "width": 70,
+      "height": 33
+    },
+    {
+      "text": "flows",
+      "src": "/landing/handwriting-v2/strengths-6.png",
+      "width": 82,
+      "height": 33
+    }
+  ],
+  "research": [
+    {
+      "text": "UX",
+      "src": "/landing/handwriting-v2/research-0.png",
+      "width": 47,
+      "height": 28
+    },
+    {
+      "text": "Research",
+      "src": "/landing/handwriting-v2/research-1.png",
+      "width": 113,
+      "height": 28
+    }
+  ],
+  "learning-heading": [
+    {
+      "text": "Things",
+      "src": "/landing/handwriting-v2/learning-heading-0.png",
+      "width": 102,
+      "height": 35
+    },
+    {
+      "text": "I",
+      "src": "/landing/handwriting-v2/learning-heading-1.png",
+      "width": 39,
+      "height": 35
+    },
+    {
+      "text": "am",
+      "src": "/landing/handwriting-v2/learning-heading-2.png",
+      "width": 50,
+      "height": 35
+    },
+    {
+      "text": "learning",
+      "src": "/landing/handwriting-v2/learning-heading-3.png",
+      "width": 114,
+      "height": 35
+    },
+    {
+      "text": "and",
+      "src": "/landing/handwriting-v2/learning-heading-4.png",
+      "width": 65,
+      "height": 35
+    },
+    {
+      "text": "getting",
+      "src": "/landing/handwriting-v2/learning-heading-5.png",
+      "width": 102,
+      "height": 35
+    },
+    {
+      "text": "better",
+      "src": "/landing/handwriting-v2/learning-heading-6.png",
+      "width": 94,
+      "height": 35
+    },
+    {
+      "text": "at:",
+      "src": "/landing/handwriting-v2/learning-heading-7.png",
+      "width": 52,
+      "height": 35
+    }
+  ],
+  "learning": [
+    {
+      "text": "Product",
+      "src": "/landing/handwriting-v2/learning-0.png",
+      "width": 112,
+      "height": 34
+    },
+    {
+      "text": "thinking,",
+      "src": "/landing/handwriting-v2/learning-1.png",
+      "width": 113,
+      "height": 34
+    },
+    {
+      "text": "usability",
+      "src": "/landing/handwriting-v2/learning-2.png",
+      "width": 135,
+      "height": 34
+    },
+    {
+      "text": "testing,",
+      "src": "/landing/handwriting-v2/learning-3.png",
+      "width": 122,
+      "height": 34
+    },
+    {
+      "text": "accessibility,",
+      "src": "/landing/handwriting-v2/learning-4.png",
+      "width": 203,
+      "height": 34
+    }
+  ],
+  "system": [
+    {
+      "text": "Design",
+      "src": "/landing/handwriting-v2/system-0.png",
+      "width": 100,
+      "height": 29
+    },
+    {
+      "text": "systems.",
+      "src": "/landing/handwriting-v2/system-1.png",
+      "width": 113,
+      "height": 29
+    }
+  ],
+  "portfolio": [
+    {
+      "text": "Go",
+      "src": "/landing/handwriting-v2/portfolio-0.png",
+      "width": 51,
+      "height": 48
+    },
+    {
+      "text": "to",
+      "src": "/landing/handwriting-v2/portfolio-1.png",
+      "width": 37,
+      "height": 48
+    },
+    {
+      "text": "my",
+      "src": "/landing/handwriting-v2/portfolio-2.png",
+      "width": 63,
+      "height": 48
+    },
+    {
+      "text": "portfolio",
+      "src": "/landing/handwriting-v2/portfolio-3.png",
+      "width": 144,
+      "height": 48
+    },
+    {
+      "text": "\u2192",
+      "src": "/landing/handwriting-v2/portfolio-4.png",
+      "width": 44,
+      "height": 48
+    }
+  ],
+  "credit": [
+    {
+      "text": "Inspired",
+      "src": "/landing/handwriting-v2/credit-0.png",
+      "width": 112,
+      "height": 36
+    },
+    {
+      "text": "by",
+      "src": "/landing/handwriting-v2/credit-1.png",
+      "width": 46,
+      "height": 36
+    },
+    {
+      "text": "Brandon",
+      "src": "/landing/handwriting-v2/credit-2.png",
+      "width": 109,
+      "height": 36
+    },
+    {
+      "text": "Strittmatter",
+      "src": "/landing/handwriting-v2/credit-3.png",
+      "width": 180,
+      "height": 36
+    }
+  ]
+}
