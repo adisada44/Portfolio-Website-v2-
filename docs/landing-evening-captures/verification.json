@@ -1,0 +1,19 @@
+{
+  "errors": [],
+  "requests": [
+    "http://127.0.0.1:5176/landing/audio/morning-birds-audible-loop.mp3",
+    "http://127.0.0.1:5176/landing/audio/evening-ambient-loop.mp3"
+  ],
+  "checks": [
+    "four responsive evening captures",
+    "device-local time zones",
+    "no selector",
+    "warm writing/cool blank page",
+    "real audio dusk swap",
+    "one context",
+    "13-second loop",
+    "off retained at dawn",
+    "cached audio",
+    "cancelled swap stays off"
+  ]
+}

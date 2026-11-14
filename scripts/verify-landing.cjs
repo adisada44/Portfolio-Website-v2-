@@ -16,6 +16,7 @@ const output = path.resolve('docs/landing-v2-captures');
       // A preference saved by the old version must no longer change the lighting.
       await context.addInitScript(()=>localStorage.setItem('portfolio-landing-environment','night'));
       const page=await context.newPage();
+      await page.clock.setFixedTime(new Date('2026-11-14T10:00:00'));
       const errors=[]; const audioRequests=[];
       page.on('pageerror',e=>errors.push(e.message));
       page.on('request',r=>{if(r.url().includes('/audio/')) audioRequests.push(r.url())});
@@ -85,15 +86,19 @@ const output = path.resolve('docs/landing-v2-captures');
       report.push({viewport:[width,height],...metrics,errors});
       await context.close();
     }
-    // Morning remains fixed even when the device clock passes the old day boundaries.
+    // Device-local dusk/dawn updates automatically without a visible selector.
     const clockContext=await browser.newContext({timezoneId:'Asia/Kolkata',reducedMotion:'reduce'});
     const clockPage=await clockContext.newPage();
-    await clockPage.clock.install({time:new Date('2026-11-09T04:59:59+05:30')});
+    await clockPage.clock.install({time:new Date('2026-11-14T17:59:59+05:30')});
     await clockPage.goto(base);
     await clockPage.waitForFunction(()=>document.querySelector('canvas').width>1);
     const morningImage=await clockPage.locator('canvas').evaluate(el=>el.toDataURL());
-    await clockPage.clock.fastForward(24*60*60*1000);
-    assert.equal(await clockPage.locator('canvas').evaluate(el=>el.toDataURL()),morningImage);
+    await clockPage.clock.runFor(31_000);
+    assert.equal(await clockPage.locator('main').getAttribute('data-environment'),'evening');
+    assert.notEqual(await clockPage.locator('canvas').evaluate(el=>el.toDataURL()),morningImage);
+    await clockPage.clock.setSystemTime(new Date('2026-11-15T06:00:00+05:30'));
+    await clockPage.clock.runFor(31_000);
+    assert.equal(await clockPage.locator('main').getAttribute('data-environment'),'morning');
     await clockContext.close();
     // Resizing the same document must update the lighting map and preserve edge-to-edge paper.
     const resizePage=await browser.newPage({viewport:{width:1440,height:955},reducedMotion:'reduce'});
@@ -105,6 +110,6 @@ const output = path.resolve('docs/landing-v2-captures');
     await resizePage.waitForFunction(()=>document.querySelector('canvas').width===440);
     await resizePage.close();
     await fs.writeFile(path.join(output,'verification.json'),JSON.stringify(report,null,2));
-    console.log('PASS: nine sizes; edge-to-edge notebook; morning only; ink checkmarks; no caption; external/same-tab links; handwriting assets; reduced motion; audio off/no request; Home/menu navigation; dynamic resizing.');
+    console.log('PASS: nine sizes; edge-to-edge notebook; automatic dusk/dawn; ink checkmarks; no selector/caption; external/same-tab links; handwriting assets; reduced motion; audio off/no request; Home/menu navigation; dynamic resizing.');
   } finally { await browser.close(); }
 })().catch(error=>{console.error(error);process.exitCode=1;});

@@ -2,6 +2,7 @@ import { Fragment, useEffect, useRef, useState, type CSSProperties } from 'react
 import handwriting from './handwriting.json';
 import MorningAudio from './MorningAudio';
 import NotebookLighting from './NotebookLighting';
+import { environmentConfig, getEnvironment } from './environment';
 import './landing.css';
 
 type InkWord = { text: string; src: string; width: number; height: number };
@@ -39,24 +40,30 @@ export default function LandingPage() {
   const [soundEnabled, setSoundEnabled] = useState(false);
   const [audioError, setAudioError] = useState(false);
   const [visible, setVisible] = useState(() => !document.hidden);
+  const [environment, setEnvironment] = useState(getEnvironment);
   const audio = useRef<MorningAudio | null>(null);
 
   useEffect(() => {
     const refresh = () => {
       setVisible(!document.hidden);
+      setEnvironment(getEnvironment());
     };
     refresh();
     document.addEventListener('visibilitychange', refresh);
     window.addEventListener('pageshow', refresh);
+    window.addEventListener('focus', refresh);
+    const clock = window.setInterval(refresh, environmentConfig.clockCheckMs);
     return () => {
       document.removeEventListener('visibilitychange', refresh);
       window.removeEventListener('pageshow', refresh);
+      window.removeEventListener('focus', refresh);
+      window.clearInterval(clock);
     };
   }, []);
 
   useEffect(() => {
     let current = true;
-    void audio.current?.setActive(soundEnabled && visible, !visible)
+    void audio.current?.setActive(soundEnabled && visible, !visible, environmentConfig.audio[environment])
       .catch(() => {
         if (current) {
           audio.current?.dispose();
@@ -66,7 +73,7 @@ export default function LandingPage() {
         }
       });
     return () => { current = false; };
-  }, [soundEnabled, visible]);
+  }, [soundEnabled, visible, environment]);
 
   useEffect(() => () => { audio.current?.dispose(); audio.current = null; }, []);
 
@@ -82,6 +89,7 @@ export default function LandingPage() {
 
   return (
     <main className="landing-page"
+      data-environment={environment}
       data-reduced-motion={preferences.reduceMotion || undefined}
       data-high-contrast={preferences.highContrast || undefined}
       data-large-text={preferences.largeText || undefined}
@@ -143,7 +151,7 @@ export default function LandingPage() {
         </div>
         <div className="notebook-page notebook-page-right" aria-hidden="true" />
         <div className="notebook-binding" aria-hidden="true" />
-        <NotebookLighting />
+        <NotebookLighting environment={environment} />
       </article>
     </main>
   );

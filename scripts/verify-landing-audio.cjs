@@ -16,6 +16,9 @@ const base=process.argv[4] || 'http://127.0.0.1:5176/';
       };
     });
     const page=await context.newPage();
+    // This suite verifies the normalized morning recording; evening retains
+    // source amplitude and uses unity gain, covered by the evening suite.
+    await page.clock.setFixedTime(new Date('2026-11-14T10:00:00'));
     const errors=[];const audioRequests=[];
     page.on('pageerror',error=>errors.push(error.message));
     page.on('request',request=>{if(request.url().includes('/landing/audio/'))audioRequests.push(request.url())});
@@ -30,9 +33,9 @@ const base=process.argv[4] || 'http://127.0.0.1:5176/';
     assert.equal(await sound.locator('svg').evaluate(el=>getComputedStyle(el).visibility),'visible');
     assert.equal(await soundOff.locator('svg').evaluate(el=>getComputedStyle(el).visibility),'hidden');
     assert.equal(await page.locator('#notebook-sound-status').textContent(),'');
-    await page.waitForFunction(()=>window.audioProbe.sources.length===1&&window.audioProbe.gains[0].gain.value>.79);
+    await page.waitForFunction(()=>window.audioProbe.sources.length===1&&window.audioProbe.gains[0].gain.value>.119);
     const initial=await page.evaluate(()=>({state:window.audioProbe.contexts[0].state,loop:window.audioProbe.sources[0].loop,duration:window.audioProbe.sources[0].buffer.duration,gain:window.audioProbe.gains[0].gain.value}));
-    assert.equal(initial.state,'running');assert.equal(initial.loop,true);assert.ok(Math.abs(initial.duration-13)<.02);assert.ok(initial.gain<=.801);
+    assert.equal(initial.state,'running');assert.equal(initial.loop,true);assert.ok(Math.abs(initial.duration-13)<.02);assert.ok(initial.gain<=.121);
     await page.locator('.notebook-controls').screenshot({path:'docs/landing-v2-captures/sound-on.png'});
     await sound.click();
     assert.equal(await sound.getAttribute('aria-pressed'),'true','Sound on must not toggle sound off');
