@@ -25,6 +25,14 @@ export default function QuickLinks() {
   return (
     <footer className="workspace-footer" aria-label="Quick links">
       <div className="quick-links-row">
+        <div className="footer-credit">
+          <span>Made with</span>
+          <span className="footer-tools">
+            <img src="/figma/homepage-2026-11/figma.svg" width={10} height={16} alt="Figma" />
+            <img src="/figma/homepage-2026-11/tool-two.png" width={16} height={16} alt="" />
+            <img src="/figma/homepage-2026-11/tool-three.png" width={20} height={20} alt="Codex" />
+          </span>
+        </div>
         <nav className="flex items-center gap-6" aria-label="Social links">
           {socialLinks.map((link) => (
             <a
@@ -47,15 +55,10 @@ export default function QuickLinks() {
           ))}
         </nav>
 
-        <a
-          href="https://docs.google.com/document/d/1TsPbPC82Y_QkZVArYMhikfcYzLpCDpH88zBHZkCwEl0/edit?usp=sharing"
-          target="_blank"
-          rel="noreferrer noopener"
-          className="link-hover resume-label font-semibold text-ink"
-          aria-label="Open Aditya Sadashiv's resume in Google Docs"
-        >
-          Resume
-        </a>
+        <div className="footer-location">
+          <img src="/figma/homepage-2026-11/cloud.svg" width={24} height={24} alt="" />
+          <span>Mumbai, IN</span>
+        </div>
       </div>
     </footer>
   );

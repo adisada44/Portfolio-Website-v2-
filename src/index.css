@@ -58,6 +58,8 @@
 }
 
 @layer components {
+  .app-shell { --color-ink: #242424; --color-copy: #464646; }
+
   .app-layout {
     display: flex;
     min-height: 100svh;
@@ -103,6 +105,7 @@
     width: 36px;
     height: 36px;
     flex: 0 0 36px;
+    border: .5px solid var(--color-progress-start);
     border-radius: 4px;
     object-fit: cover;
   }
@@ -145,7 +148,7 @@
     width: min(100%, 520px);
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+    gap: 16px;
     color: var(--color-copy);
   }
 
@@ -185,7 +188,7 @@
     display: flex;
     width: min(100%, 319px);
     flex-direction: column;
-    gap: 20px;
+    gap: 16px;
     text-align: left;
   }
 
@@ -275,33 +278,24 @@
   }
 
   .workspace-footer {
-    position: relative;
-    z-index: 10;
-    display: flex;
-    width: auto;
-    flex-direction: column;
-    align-items: center;
-    gap: clamp(12px, 2vw, 16px);
-    margin: 0;
-    padding: 0;
-  }
-
-  .workspace-footer-divider {
     width: 100%;
-    height: 1px;
-    background: var(--color-stroke);
+    background: url('/figma/homepage-2026-11/workspace-divider.svg') left top / 100% 1px no-repeat;
+    padding: 17px 24px calc(124px + env(safe-area-inset-bottom, 0px));
   }
-
   .quick-links-row {
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: clamp(24px, 5vw, 44px);
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
   }
-
-  .resume-label {
-    font-size: 15px;
-    line-height: var(--line-height-body);
+  .footer-credit, .footer-tools, .footer-location { display: inline-flex; align-items: center; gap: 8px; }
+  .footer-credit, .footer-location { font-size: 13px; line-height: 21px; font-weight: 600; }
+  .footer-credit { gap: 12px; }
+  .footer-location { color: var(--color-copy); }
+  @media (max-width: 599px) {
+    .quick-links-row { justify-content: center; }
+    .quick-links-row nav { order: -1; width: 100%; justify-content: center; }
   }
 
   .weather-region {
@@ -409,7 +403,7 @@
     position: fixed;
     z-index: 50;
     bottom: calc(12px + env(safe-area-inset-bottom, 0px));
-    right: calc(12px + env(safe-area-inset-right, 0px));
+    left: env(safe-area-inset-left, 0px);
     width: 76px;
     height: 98px;
   }
@@ -421,11 +415,12 @@
     width: 76px;
     height: 98px;
     cursor: pointer;
-    transform-origin: bottom right;
+    transform-origin: bottom left;
     transition: transform 180ms var(--ease-out);
     touch-action: manipulation;
   }
 
+  .mascot-still { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .mascot-art {
     position: absolute;
     inset: 0;
@@ -480,7 +475,7 @@
     box-shadow: 0 14px 40px rgb(17 17 17 / 10%);
     padding: 16px 24px;
     overflow-y: auto;
-    transform-origin: bottom right;
+    transform-origin: bottom left;
   }
 
   .accessibility-panel-heading {
@@ -639,6 +634,8 @@ html[data-contrast="high"] {
   --color-stroke: #9a9a9a;
 }
 
+html[data-contrast="high"] .app-shell { --color-copy: #333333; }
+
 html[data-focus="enhanced"] a:focus-visible,
 html[data-focus="enhanced"] button:focus-visible {
   outline: 3px solid #005fcc;
@@ -671,17 +668,17 @@ html[data-text-size="large"] .profile-interests .profile-interest-heading {
     height: 100%;
     min-height: 0;
     grid-template-columns: 344px minmax(0, 1fr);
-    column-gap: 32px;
+    column-gap: 0;
     grid-template-rows: minmax(0, 1fr);
     grid-template-areas: "rail workspace";
-    padding-right: 31px;
+    padding-right: 0;
   }
 
   .app-layout::before {
     position: absolute;
-    left: 360px;
-    top: 26px;
-    width: calc(100svh - 52px);
+    left: 345px;
+    top: 0;
+    width: 100svh;
     height: 1px;
     background: url('/figma/homepage-2026-11/rail-divider.svg') repeat-x;
     transform: rotate(90deg);
@@ -694,7 +691,7 @@ html[data-text-size="large"] .profile-interests .profile-interest-heading {
     gap: 72px;
     min-height: 0;
     overflow-y: auto;
-    padding: 24px 0 24px 24px;
+    padding: 24px 24px 178px 16px;
   }
 
   .profile-bio,
@@ -736,34 +733,15 @@ html[data-text-size="large"] .profile-interests .profile-interest-heading {
     height: 100%;
   }
 
-  .workspace-shell::before {
-    position: absolute;
-    z-index: 9;
-    top: 59px;
-    right: 0;
-    left: 0;
-    height: 1px;
-    background: url('/figma/homepage-2026-11/workspace-divider.svg') repeat-x;
-    content: "";
-  }
-
-  .workspace-grid {
+  .workspace-shell {
     display: grid;
-    min-height: 0;
-    height: 100%;
-    place-items: center;
-    overflow: hidden;
-    padding: 36px 0 0;
+    grid-template-rows: 65px minmax(0, 1fr) auto;
   }
-
-  .weather-region {
-    position: absolute;
-    z-index: 20;
-    top: 19px;
-    right: 31px;
-    min-height: 0;
-    width: auto;
-    padding: 0;
+  .workspace-grid {
+    grid-row: 2;
+    display: grid;
+    place-items: center;
+    overflow-y: auto;
   }
 
   .workspace-status {
@@ -789,49 +767,21 @@ html[data-text-size="large"] .profile-interests .profile-interest-heading {
     line-height: var(--line-height-body);
   }
 
-  .workspace-footer {
-    gap: 0;
-    align-items: flex-start;
-    margin: 0;
-    padding: 0;
-  }
-
-  .quick-links-row { gap: 44px; }
-
-  .resume-label {
-    font-size: 15px;
-    line-height: 21px;
-  }
-
-  .weather-status {
-    flex-wrap: nowrap;
-    justify-content: flex-start;
-    text-align: left;
-  }
-
-  .weather-copy {
-    font-size: 13px;
-    line-height: 21px;
-  }
-
+  .workspace-footer { grid-row: 3; padding-bottom: 16px; }
+  .project-link-row { font-size: 15px; line-height: 21px; }
   .mascot-control {
-    --mascot-height: 137px;
-    bottom: calc(var(--mascot-edge) + env(safe-area-inset-bottom, 0px));
-    right: calc(var(--mascot-edge) + env(safe-area-inset-right, 0px));
-    width: 110px;
-    height: 137px;
+    --mascot-height: 162px;
+    bottom: env(safe-area-inset-bottom, 0px);
+    width: 130px;
+    height: 162px;
   }
-
-  .mascot-button {
-    width: 110px;
-    height: 137px;
-  }
+  .mascot-button { width: 100%; height: 100%; }
 
   .accessibility-panel {
     position: absolute;
-    right: calc(100% + var(--mascot-menu-gap));
+    right: auto;
     bottom: 18px;
-    left: auto;
+    left: calc(100% + var(--mascot-menu-gap));
     width: 280px;
     max-height: calc(100dvh - 48px - env(safe-area-inset-bottom, 0px));
     overflow-y: auto;

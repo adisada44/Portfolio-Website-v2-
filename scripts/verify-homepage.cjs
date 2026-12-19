@@ -42,9 +42,9 @@ const base = process.argv[4] || 'http://127.0.0.1:5176/home';
       assert.equal(metrics.bodyFont,'15px');
       assert.ok(metrics.masks.every(asset=>asset.mask!=='none'&&asset.box.width>0));
       if(width===1440) {
-        assert.equal(metrics.mascot.x,1322);
-        assert.equal(metrics.mascot.y,810);
-        assert.equal(metrics.mascot.width,110);
+        assert.equal(metrics.mascot.x,0);
+        assert.equal(metrics.mascot.y,793);
+        assert.equal(metrics.mascot.width,130);
         assert.equal(metrics.rail.width,344);
       }
       const stem = `${width}x${height}`;

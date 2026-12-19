@@ -11,7 +11,7 @@ type InterestItemProps = {
 };
 
 const BioHighlight = ({ children }: { children: ReactNode }) => (
-  <span className="text-ink">{children}</span>
+  <span className="font-semibold text-ink">{children}</span>
 );
 
 const InlineHighlight = ({ children }: { children: ReactNode }) => (
@@ -56,10 +56,9 @@ export function ProfileBio() {
       </div>
       <p className="profile-bio-copy">
         I have <BioHighlight>0.6 years of experience</BioHighlight>{' '}
-        designing in <BioHighlight>B2B SaaS domain</BioHighlight>,
-        specifically complex workflows in a{' '}
-        <BioHighlight>Compliance Management software</BioHighlight> used
-        by large enterprises.
+        designing in <BioHighlight>B2B domain</BioHighlight>,
+        specifically redesigning user flows in a{' '}
+        <BioHighlight>Governance, Risk and Compliance platform</BioHighlight> for Optimas.AI Inc.
       </p>
       <div className="profile-divider profile-divider-bio" aria-hidden="true" />
     </section>
@@ -79,22 +78,14 @@ export function ProfileInterests() {
         </p>
 
         <div className="profile-interest-groups">
-          <InterestItem note="Did not want to be left with only “design” skills">
-            Dabbling with{' '}
-            <InlineLink href="https://threejs.org/">Three.js</InlineLink>
+          <InterestItem>
+            Learning <InlineHighlight>product</InlineHighlight> and <InlineHighlight>systems thinking</InlineHighlight>
           </InterestItem>
-
-          <InterestItem note="To know why people behave the way they do">
+          <InterestItem>Looking for answers to life at the Gym</InterestItem>
+          <InterestItem>
             Currently reading about{' '}
-            <InlineLink href="https://thedecisionlab.com/biases">
-              cognitive biases
-            </InlineLink>
+            <InlineLink href="https://thedecisionlab.com/biases">cognitive biases</InlineLink>
           </InterestItem>
-
-          <InterestItem note="Because, where else?">
-            Looking for answers to life at the Gym
-          </InterestItem>
-
           <InterestItem>
             Enhancing my taste through <InlineHighlight>cinema</InlineHighlight>
           </InterestItem>

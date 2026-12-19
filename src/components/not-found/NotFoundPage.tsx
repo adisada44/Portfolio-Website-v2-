@@ -70,8 +70,6 @@ export default function NotFoundPage() {
     const visual = visualRef.current;
     const sentence = sentenceRef.current;
     if (!stage || !visual || !root || !sentence) return;
-    const previousTitle = document.title;
-    document.title = '404 — Aditya Sadashiv';
     const config = configRef.current;
     const letters = [...sentence.querySelectorAll<HTMLElement>('.swallow-letter')];
     setRestingLetters(letters);
@@ -96,7 +94,7 @@ export default function NotFoundPage() {
       root.dataset.motion = 'static';
       root.dataset.playback = 'paused';
       const disposeFallback = createFallbackHeroLayout(visual, config);
-      return () => { disposeFallback(); document.title = previousTitle; };
+      return disposeFallback;
     }
     const tension = createTensionTimeline(letters, scene, config, visual);
     const world = createWorldEffects(root, scene, config);
@@ -169,7 +167,6 @@ export default function NotFoundPage() {
       disposeFallback?.();
       scene.dispose();
       root.removeEventListener('hole-feed', feed);
-      document.title = previousTitle;
     };
   }, [settings]);
 

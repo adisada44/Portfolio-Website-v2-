@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import AccessibilityMascot from './components/AccessibilityMascot';
-import MumbaiStatus from './components/MumbaiStatus';
 import { ProfileBio, ProfileInterests } from './components/ProfileRail';
 import QuickLinks from './components/QuickLinks';
 import WorkspaceGrid from './components/WorkspaceGrid';
@@ -88,18 +87,14 @@ function App() {
   return (
     <div className="app-shell min-h-dvh bg-canvas text-ink">
       <div className="app-layout">
-        <aside className="profile-rail" aria-label="About Aditya and quick links">
+        <aside className="profile-rail" aria-label="About Aditya">
           <ProfileBio />
           <ProfileInterests />
-          <QuickLinks />
         </aside>
 
         <div className="workspace-shell">
           <WorkspaceGrid />
-        </div>
-
-        <div className="weather-region">
-          <MumbaiStatus />
+          <QuickLinks />
         </div>
       </div>
 

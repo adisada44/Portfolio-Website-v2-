@@ -1,8 +1,11 @@
 .landing-page {
   --ink-scale: clamp(.8px, .061vw, .96px);
   --rule-height: 34px;
+  --red-rule-end: calc(var(--rule-height) + var(--rule-height));
   --paper: #f4f1e7;
   --paper-rule: #7195ac38;
+  --red-rule-ink: #ce6265;
+  --binding-margin: 10px;
   position: relative;
   isolation: isolate;
   min-height: 100svh;
@@ -33,10 +36,15 @@
   min-width: 0;
   background-color: var(--paper);
   background-image:
-    linear-gradient(transparent 92px, #a4788b44 92px 93px, transparent 93px),
+    linear-gradient(transparent calc(var(--red-rule-end) - 1px), var(--red-rule-ink) calc(var(--red-rule-end) - 1px) var(--red-rule-end), transparent var(--red-rule-end)),
     repeating-linear-gradient(transparent 0 calc(var(--rule-height) - 1px), var(--paper-rule) calc(var(--rule-height) - 1px) var(--rule-height));
-  background-position: 0 0, 0 10px;
+  /* Leave unprinted paper at the bound edge of each sheet. */
+  background-size: calc(100% - var(--binding-margin)) 100%;
+  background-repeat: repeat-y;
+  background-position: left 10px;
 }
+.notebook-page-left { box-shadow: inset -1px 0 #594b3652; }
+.notebook-page-right { background-position: right 10px; box-shadow: inset 1px 0 #fff8; }
 .notebook-page::before { content: ''; position: absolute; inset: 0; pointer-events: none; }
 .notebook-page-left::before {
   background: linear-gradient(90deg, #aa9a7520, transparent 5%, transparent 79%, #fff4 89%, #554e3833 100%);

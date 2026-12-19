@@ -315,9 +315,12 @@ export default function AccessibilityMascot({
         onClick={onMascotActivate}
         onKeyDown={onMascotKeyDown}
       >
+        {(!isFirstFrameReady || (motionIsReduced && !isOpen)) && (
+          <img className="mascot-still" src="/figma/homepage-2026-11/mascot.png" alt="" />
+        )}
         <span
           className="mascot-art"
-          data-ready={isFirstFrameReady}
+          data-ready={isFirstFrameReady && (!motionIsReduced || isOpen)}
           aria-hidden="true"
         >
           {mascotFrames.map((src) => (
