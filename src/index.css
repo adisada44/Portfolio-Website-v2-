@@ -382,21 +382,26 @@
     animation: progress-runner 1.35s linear infinite;
   }
 
-  .hammer-motion {
-    position: relative;
-    display: block;
-    width: 40px;
-    height: 40px;
+  .workspace-cradle {
+    width: min(100%, clamp(136px, 15vw, 176px));
+    color: var(--color-copy);
   }
 
-  .hammer-icon {
+  .workspace-cradle svg {
     display: block;
-    width: 40px;
-    height: 40px;
-    transform-origin: 72% 78%;
-    will-change: transform;
-    animation: hammer-strike 1.6s var(--ease-in-out) infinite;
+    width: 100%;
+    fill: var(--color-canvas);
+    stroke: color-mix(in srgb, currentColor 55%, var(--color-canvas));
+    stroke-width: 1;
+    stroke-linejoin: round;
+    stroke-linecap: round;
   }
+
+  .workspace-cradle :is(path, ellipse) { vector-effect: non-scaling-stroke; }
+  .workspace-cradle .nf { fill: none; }
+  .workspace-cradle .lo { stroke: color-mix(in srgb, currentColor 35%, var(--color-canvas)); }
+  .workspace-cradle .sil { stroke: color-mix(in srgb, currentColor 75%, var(--color-canvas)); }
+  .workspace-cradle .hi { stroke: var(--color-ink); }
 
   .mascot-control {
     --mascot-height: 98px;
@@ -588,13 +593,6 @@
     to { transform: translateX(250%); }
   }
 
-  @keyframes hammer-strike {
-    0%, 18%, 100% { transform: rotate(-18deg) translateY(0); }
-    36% { transform: rotate(-31deg) translateY(-1px); }
-    51% { transform: rotate(9deg) translateY(1px) scaleY(0.97); }
-    60% { transform: rotate(-3deg) translateY(0); }
-    72% { transform: rotate(-18deg) translateY(0); }
-  }
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -793,8 +791,7 @@ html[data-text-size="large"] .profile-interests .profile-interest-heading {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .progress-runner,
-  .hammer-icon { animation: none; }
+  .progress-runner { animation: none; }
 
   .quick-link-glyph,
   .external-link-icon,
@@ -803,8 +800,7 @@ html[data-text-size="large"] .profile-interests .profile-interest-heading {
   }
 }
 
-html[data-user-motion="reduced"] .progress-runner,
-html[data-user-motion="reduced"] .hammer-icon {
+html[data-user-motion="reduced"] .progress-runner {
   animation: none;
 }
 

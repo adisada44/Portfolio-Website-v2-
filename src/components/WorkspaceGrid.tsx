@@ -1,11 +1,11 @@
+import NewtonsCradle from './cradle/NewtonsCradle';
+
 export default function WorkspaceGrid() {
   return (
     <main className="workspace-grid">
       <section className="workspace-status">
         <div className="workspace-empty-state">
-          <span className="hammer-motion" aria-hidden="true">
-            <img src="/figma/homepage-2026-11/hammer.svg" alt="" width={40} height={40} className="hammer-icon" />
-          </span>
+          <NewtonsCradle />
 
           <div className="workspace-empty-content">
             <div className="workspace-story">
